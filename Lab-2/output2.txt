@@ -1,0 +1,15 @@
+## Problem observed
+
+1)The program threw a TypeError while displaying account details.
+
+2)The error occurred during string concatenation with account attributes.
+
+##Issue
+
+1)The Account object was created, but its attributes (acc_no, name, balance) were not initialized with values.
+
+2)The method fill_account_data() was defined but contained only pass, so no data was stored.
+
+3)When display_account_data() tried to access these attributes, their values were still None.
+
+4)Thus python does not allow concatenation of a string with a NoneType, leading to a runtime error

@@ -1,0 +1,5 @@
+1)The main finding found are any modification done by AccountManager1 is visible to AccountManager2.
+
+2)It proves that objects are passed by reference and are not copied
+
+3)It uses shared memory reference behaviour in python objects.
